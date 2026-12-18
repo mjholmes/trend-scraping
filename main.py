@@ -15,7 +15,7 @@ def post_to_teams(trend_url, title, message):
     headers = {"Content-Type": "application/json"}
     payload = {"title": title, "text": f"```\n{message}\n```"}
     response = requests.post(trend_url, headers=headers, data=json.dumps(payload))
-    if response.status_code == 200:
+    if response.ok:
         print("Message posted successfully")
     else:
         print(f"Failed to post message: {response.status_code}, {response.text}")
