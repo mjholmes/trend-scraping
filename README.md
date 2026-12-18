@@ -46,7 +46,7 @@ By default the code is setup to run regularly every 4 hours. If you want to chan
    WEBHOOK_URL=your_teams_webhook_url
    ```
 
-   Replace the placeholder values with your actual IP addresses, username, password, and Teams webhook URL (in Teams right click on a channel, choose "Manage channel" then "Settings" and add an "incoing webhook" connector).
+   Replace the placeholder values with your actual IP addresses, username, password, and ~~Teams webhook URL (in Teams right click on a channel, choose "Manage channel" then "Settings" and add an "incoing webhook" connector)~~. Teams webhooks are now deprecated. A quick workaround is a Power automate flow triggered on a HTTP request being received and have it post in a Chat or Channel.
 
 1. **Running the Script**: Execute the `main.py` script to start scraping alarm data and posting it to Microsoft Teams.
 
